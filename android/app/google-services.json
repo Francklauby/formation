@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "367651068994",
+    "project_id": "asyconf-2c22d",
+    "storage_bucket": "asyconf-2c22d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367651068994:android:9e2d16a356d447497f61db",
+        "android_client_info": {
+          "package_name": "com.example.petitcoin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDumrlPQMn7uud4AIAzWVW082tK_e_Sf-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
